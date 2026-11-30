@@ -54,7 +54,7 @@
 	"devDependencies": {
 		"@genii/models": "workspace:*",
 		"@genii/orchestrator": "workspace:*",
-		"@types/node": "24.19.2",
+		"@types/node": "24.19.3",
 		"@types/react": "18.3.32",
 		"tsup": "8.5.1",
 		"typescript": "7.0.2",
