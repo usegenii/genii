@@ -57,7 +57,7 @@
 		"@types/node": "24.19.5",
 		"@types/react": "18.3.33",
 		"tsup": "8.5.1",
-		"typescript": "7.0.2",
+		"typescript": "7.1.2",
 		"vitest": "3.2.7"
 	}
 }
